@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "guaniao:block/avian_altar_stone",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "guaniao:block/avian_altar_stone",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "guaniao:block/avian_altar_stone",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "guaniao:block/avian_altar_stone",
+      "y": 270
+    }
+  }
+}

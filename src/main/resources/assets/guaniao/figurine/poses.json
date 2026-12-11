@@ -1,0 +1,1554 @@
+{
+  "night_heron": {
+    "model": "guaniao:geo/night_heron.geo.json",
+    "texture": "guaniao:textures/entity/night_heron.png",
+    "source_animation": "night_heron",
+    "source_pose": "idle",
+    "bones": {
+      "body": {
+        "rotation": [
+          -20.75,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "head": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          -2.425,
+          3.725
+        ]
+      },
+      "tianxian_1": {
+        "rotation": [
+          -40,
+          0,
+          0
+        ]
+      },
+      "wing_fly_left": {
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      },
+      "neck": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          0.5,
+          1
+        ]
+      },
+      "wing_fly_right": {
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tianxian_2": {
+        "rotation": [
+          -45.23809,
+          -1.77007,
+          1.78151
+        ]
+      }
+    }
+  },
+  "sparrow": {
+    "model": "guaniao:geo/sparrow.geo.json",
+    "texture": "guaniao:textures/entity/sparrow.png",
+    "source_animation": "sparrow",
+    "source_pose": "animation.idle",
+    "bones": {
+      "body": {
+        "position": [
+          0,
+          -0.02,
+          0
+        ]
+      },
+      "body_up": {
+        "rotation": [
+          -7.25,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          -0.45,
+          0
+        ]
+      },
+      "right_wing": {
+        "rotation": [
+          0,
+          3,
+          10
+        ]
+      },
+      "head": {
+        "rotation": [
+          7.066987,
+          0,
+          0
+        ]
+      },
+      "left_leg_A": {
+        "rotation": [
+          17.5,
+          -10,
+          0
+        ]
+      },
+      "left_leg_B": {
+        "rotation": [
+          -30,
+          0,
+          0
+        ]
+      },
+      "left_leg_C": {
+        "rotation": [
+          12.5,
+          0,
+          0
+        ]
+      },
+      "right_leg_A": {
+        "rotation": [
+          17.5,
+          10,
+          0
+        ]
+      },
+      "right_leg_B": {
+        "rotation": [
+          -30,
+          0,
+          0
+        ]
+      },
+      "right_leg_C": {
+        "rotation": [
+          12.5,
+          0,
+          0
+        ]
+      },
+      "tail": {
+        "rotation": [
+          -12.5,
+          0,
+          0
+        ]
+      },
+      "left_wing": {
+        "rotation": [
+          0,
+          -3,
+          -10
+        ]
+      }
+    }
+  },
+  "long_tailed_tit": {
+    "model": "guaniao:geo/long_tailed_tit.geo.json",
+    "texture": "guaniao:textures/entity/long_tailed_tit.png",
+    "source_animation": "long_tailed_tit",
+    "source_pose": "idle",
+    "bones": {
+      "Root": {
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "cockatiel": {
+    "model": "guaniao:geo/cockatiel.geo.json",
+    "texture": "guaniao:textures/entity/cockatiel/gray_yellow_face.png",
+    "source_animation": "cockatiel",
+    "source_pose": "animation.idle",
+    "bones": {
+      "head": {
+        "rotation": [
+          -5,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0.5
+        ]
+      },
+      "beak": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "crest": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "body": {
+        "rotation": [
+          -0.0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0.1,
+          0
+        ]
+      },
+      "tail": {
+        "rotation": [
+          75,
+          0,
+          0
+        ]
+      },
+      "right": {
+        "rotation": [
+          30,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          -0.5,
+          -0.9
+        ]
+      },
+      "waist": {
+        "rotation": [
+          5,
+          0,
+          0
+        ]
+      },
+      "right_wing_fly": {
+        "rotation": [
+          30,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          -0.5,
+          -0.9
+        ],
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      },
+      "left": {
+        "rotation": [
+          30,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          -0.5,
+          -0.9
+        ]
+      },
+      "left_wing_fly": {
+        "rotation": [
+          30,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          -0.5,
+          -0.9
+        ],
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "macaw": {
+    "model": "guaniao:geo/macaw.geo.json",
+    "texture": "guaniao:textures/entity/macaw/variant_1.png",
+    "source_animation": "macaw",
+    "source_pose": "idle",
+    "bones": {
+      "body": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          -0.225,
+          0
+        ]
+      },
+      "head": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0.05,
+          0
+        ]
+      },
+      "wing_left": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leg_left_2": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "foot_left": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leg_right_2": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "foot_right": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "budgerigar": {
+    "model": "guaniao:geo/budgerigar.geo.json",
+    "texture": "guaniao:textures/entity/budgerigar.png",
+    "source_animation": "budgerigar",
+    "source_pose": "idle",
+    "bones": {
+      "leg_left_2": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "foot_left": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "body": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          -0.225,
+          0
+        ]
+      },
+      "head": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0.05,
+          0
+        ]
+      },
+      "wing_left": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "wing_right": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leg_right_2": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "foot_right": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "spotted_dove": {
+    "model": "guaniao:geo/spotted_dove.geo.json",
+    "texture": "guaniao:textures/entity/spotted_dove.png",
+    "source_animation": "spotted_dove",
+    "source_pose": "idle",
+    "bones": {
+      "Head": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0.05,
+          0
+        ]
+      },
+      "Wing_Right": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "Wing_Left": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "body": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          -0.225,
+          0
+        ]
+      }
+    }
+  },
+  "pigeon": {
+    "model": "guaniao:geo/columbid.geo.json",
+    "texture": "guaniao:textures/entity/pigeon_gray.png",
+    "source_animation": "columbid",
+    "source_pose": "idle",
+    "bones": {
+      "Head": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0.05,
+          0
+        ]
+      },
+      "Wing_Right": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "Wing_Left": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "body": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          -0.225,
+          0
+        ]
+      }
+    }
+  },
+  "crow": {
+    "model": "guaniao:geo/crow.geo.json",
+    "texture": "guaniao:textures/entity/crow.png",
+    "source_animation": "crow",
+    "source_pose": "animation.idle",
+    "bones": {
+      "all": {
+        "position": [
+          0,
+          -0.1,
+          0
+        ]
+      },
+      "left_leg": {
+        "rotation": [
+          17.5,
+          -7.5,
+          0
+        ]
+      },
+      "left_leg2": {
+        "rotation": [
+          -32.5,
+          0,
+          0
+        ]
+      },
+      "left_leg3": {
+        "rotation": [
+          15,
+          0,
+          0
+        ]
+      },
+      "head": {
+        "rotation": [
+          5,
+          0,
+          0
+        ]
+      },
+      "left_wing": {
+        "rotation": [
+          0,
+          4.5,
+          20
+        ]
+      },
+      "right_leg": {
+        "rotation": [
+          17.5,
+          7.5,
+          0
+        ]
+      },
+      "right_leg2": {
+        "rotation": [
+          -32.5,
+          0,
+          0
+        ]
+      },
+      "right_leg3": {
+        "rotation": [
+          15,
+          0,
+          0
+        ]
+      },
+      "right_wing": {
+        "rotation": [
+          0,
+          -4.5,
+          -20
+        ]
+      },
+      "body_move": {
+        "rotation": [
+          0.25,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0.0,
+          0
+        ]
+      },
+      "left_wing2": {
+        "rotation": [
+          0,
+          4.5,
+          20
+        ]
+      },
+      "right_wing2": {
+        "rotation": [
+          0,
+          4.5,
+          20
+        ]
+      },
+      "fly_wing": {
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "seagull": {
+    "model": "guaniao:geo/seagull.geo.json",
+    "texture": "guaniao:textures/entity/seagull.png",
+    "source_animation": "seagull",
+    "source_pose": "idle",
+    "bones": {
+      "body": {
+        "rotation": [
+          -3.25,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "head": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0.075,
+          -0.275
+        ]
+      },
+      "wing_fly_left": {
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      },
+      "neck": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "wing_fly_right": {
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "kiwi": {
+    "model": "guaniao:geo/kiwi.geo.json",
+    "texture": "guaniao:textures/entity/kiwi.png",
+    "source_animation": "kiwi",
+    "source_pose": "animation.idle",
+    "bones": {
+      "upbody": {
+        "rotation": [
+          2.0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0.0,
+          0
+        ]
+      },
+      "neck": {
+        "rotation": [
+          -2.0,
+          0,
+          0
+        ]
+      },
+      "leg_left": {
+        "position": [
+          -0.5,
+          0,
+          -1
+        ]
+      },
+      "leg_right": {
+        "position": [
+          0.5,
+          0,
+          1
+        ]
+      },
+      "eye": {
+        "scale": [
+          1,
+          1.0,
+          1
+        ]
+      }
+    }
+  },
+  "myna": {
+    "model": "guaniao:geo/myna.geo.json",
+    "texture": "guaniao:textures/entity/myna.png",
+    "source_animation": "myna",
+    "source_pose": "animation.idle",
+    "bones": {
+      "head": {
+        "rotation": [
+          5,
+          0,
+          0
+        ]
+      },
+      "root": {
+        "position": [
+          0,
+          -0.1,
+          0
+        ]
+      },
+      "body": {
+        "rotation": [
+          0.25,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0.0,
+          0
+        ]
+      },
+      "fly": {
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leg_left": {
+        "rotation": [
+          5,
+          0,
+          0
+        ]
+      },
+      "leg_left_2": {
+        "rotation": [
+          -10,
+          0,
+          0
+        ]
+      },
+      "foot_left": {
+        "rotation": [
+          10,
+          0,
+          0
+        ]
+      },
+      "leg_right": {
+        "rotation": [
+          5,
+          0,
+          0
+        ]
+      },
+      "leg_right_2": {
+        "rotation": [
+          -10,
+          0,
+          0
+        ]
+      },
+      "foot_right": {
+        "rotation": [
+          10,
+          0,
+          0
+        ]
+      },
+      "eye": {
+        "scale": [
+          1,
+          1.0,
+          1
+        ]
+      }
+    }
+  },
+  "cassowary": {
+    "model": "guaniao:geo/cassowary.geo.json",
+    "texture": "guaniao:textures/entity/cassowary.png",
+    "source_animation": "cassowary",
+    "source_pose": "idle",
+    "bones": {
+      "root": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leftLeg": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leftForeLeg": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leftFoot": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "rightLeg": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "rightForeLeg": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "rightFoot": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "body": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "neckLower": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "neckUpper": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "head": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "kestrel": {
+    "model": "guaniao:geo/kestrel.geo.json",
+    "texture": "guaniao:textures/entity/kestrel.png",
+    "source_animation": "kestrel",
+    "source_pose": "idle",
+    "bones": {
+      "head": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0.05,
+          0
+        ]
+      },
+      "body": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          -0.225,
+          0
+        ]
+      },
+      "wing_left": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "wing_right": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "woodcock": {
+    "model": "guaniao:geo/woodcock.geo.json",
+    "texture": "guaniao:textures/entity/woodcock.png",
+    "source_animation": "woodcock",
+    "source_pose": "animation.idle",
+    "bones": {
+      "root": {
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "body": {
+        "position": [
+          0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "neck": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "eye": {
+        "scale": [
+          1,
+          1.0,
+          1
+        ]
+      },
+      "leg_right": {
+        "rotation": [
+          17.5,
+          -7.5,
+          0
+        ],
+        "position": [
+          1,
+          0,
+          0
+        ]
+      },
+      "leg_right_2": {
+        "rotation": [
+          5,
+          0,
+          0
+        ]
+      },
+      "foot_right": {
+        "rotation": [
+          -22.5,
+          0,
+          0
+        ]
+      },
+      "fly": {
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      },
+      "leg_left": {
+        "rotation": [
+          -15,
+          5,
+          0
+        ],
+        "position": [
+          -1,
+          0,
+          0
+        ]
+      },
+      "leg_left_2": {
+        "rotation": [
+          7.5,
+          0,
+          0
+        ]
+      },
+      "foot_left": {
+        "rotation": [
+          7.5,
+          0,
+          0
+        ]
+      },
+      "root_shape": {
+        "scale": [
+          0.45,
+          0.45,
+          0.45
+        ]
+      }
+    }
+  },
+  "umbrella_cockatoo": {
+    "model": "guaniao:geo/umbrella_cockatoo.geo.json",
+    "texture": "guaniao:textures/entity/umbrella_cockatoo.png",
+    "source_animation": "umbrella_cockatoo",
+    "source_pose": "animation.idle",
+    "bones": {
+      "root": {
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "body": {
+        "position": [
+          0,
+          0.0,
+          0
+        ]
+      },
+      "fly": {
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      },
+      "neck": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "eye": {
+        "scale": [
+          1,
+          1.0,
+          1
+        ]
+      },
+      "bone4": {
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "hummingbird": {
+    "model": "guaniao:geo/hummingbird.geo.json",
+    "texture": "guaniao:textures/entity/hummingbird.png",
+    "source_animation": "hummingbird_runtime",
+    "source_pose": "animation.idle",
+    "bones": {
+      "head": {
+        "rotation": [
+          5,
+          0,
+          0
+        ]
+      },
+      "hip": {
+        "position": [
+          0,
+          0.0625,
+          0
+        ]
+      },
+      "eye": {
+        "scale": [
+          1,
+          1.0,
+          1
+        ]
+      }
+    }
+  },
+  "cockatoo": {
+    "model": "guaniao:geo/cockatoo.geo.json",
+    "texture": "guaniao:textures/entity/cockatoo.png",
+    "source_animation": "cockatoo",
+    "source_pose": "animation.idle",
+    "bones": {
+      "root": {
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "body": {
+        "position": [
+          0,
+          0.0,
+          0
+        ]
+      },
+      "neck": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beak": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "beak_upper": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tail": {
+        "rotation": [
+          7.5,
+          0,
+          0
+        ]
+      },
+      "eye": {
+        "scale": [
+          1,
+          1.0,
+          1
+        ]
+      },
+      "fly": {
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "kingfisher": {
+    "model": "guaniao:geo/kingfisher.geo.json",
+    "texture": "guaniao:textures/entity/kingfisher.png",
+    "source_animation": "kingfisher",
+    "source_pose": "animation.idle",
+    "bones": {
+      "head": {
+        "rotation": [
+          5,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "upbody": {
+        "rotation": [
+          1,
+          0,
+          0
+        ]
+      },
+      "body": {
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0.0625,
+          0
+        ]
+      },
+      "tail": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "eye": {
+        "scale": [
+          1,
+          1.0,
+          1
+        ]
+      },
+      "root": {
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "ostrich": {
+    "model": "guaniao:geo/ostrich.geo.json",
+    "texture": "guaniao:textures/entity/ostrich.png",
+    "source_animation": "ostrich",
+    "source_pose": "animation.idle",
+    "bones": {
+      "upbody": {
+        "rotation": [
+          0.0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0.25,
+          0
+        ]
+      },
+      "NeckAll": {
+        "rotation": [
+          -0.5,
+          0,
+          0
+        ]
+      },
+      "neck1": {
+        "rotation": [
+          0.0,
+          0,
+          0
+        ]
+      },
+      "neck2": {
+        "rotation": [
+          -0.0,
+          0,
+          0
+        ]
+      },
+      "head": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "right_leg": {
+        "rotation": [
+          0,
+          5,
+          0
+        ]
+      },
+      "left_leg": {
+        "rotation": [
+          0,
+          -5,
+          0
+        ]
+      },
+      "eye": {
+        "scale": [
+          1,
+          1.0,
+          1
+        ]
+      }
+    }
+  },
+  "java_sparrow": {
+    "model": "guaniao:geo/java_sparrow.geo.json",
+    "texture": "guaniao:textures/entity/java_sparrow_1.png",
+    "source_animation": "java_sparrow",
+    "source_pose": "animation.idle",
+    "bones": {
+      "head": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "Eye": {
+        "scale": [
+          1,
+          1.0,
+          1
+        ]
+      },
+      "body": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fly_w": {
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "plumbeous_water_redstart": {
+    "model": "guaniao:geo/plumbeous_water_redstart.geo.json",
+    "texture": "guaniao:textures/entity/plumbeous_water_redstart.png",
+    "source_animation": "plumbeous_water_redstart",
+    "source_pose": "animation.idle",
+    "bones": {
+      "root": {
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "all": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "body_up": {
+        "rotation": [
+          -5.5,
+          0,
+          0
+        ]
+      },
+      "tail": {
+        "rotation": [
+          68.5,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "head": {
+        "rotation": [
+          -10,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          -0.5
+        ]
+      },
+      "wing_left": {
+        "position": [
+          0,
+          -0.5,
+          0
+        ]
+      },
+      "wing_right": {
+        "position": [
+          0,
+          -0.5,
+          0
+        ]
+      },
+      "Lefttail": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "Righttail": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "wing_fly_left": {
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      },
+      "wing_fly_right": {
+        "scale": [
+          0,
+          0,
+          0
+        ]
+      },
+      "eye": {
+        "scale": [
+          1,
+          1.0,
+          1
+        ]
+      },
+      "body": {
+        "rotation": [
+          -17.5,
+          0.1854,
+          -0.4974
+        ],
+        "position": [
+          0,
+          0.0,
+          0
+        ]
+      }
+    }
+  }
+}

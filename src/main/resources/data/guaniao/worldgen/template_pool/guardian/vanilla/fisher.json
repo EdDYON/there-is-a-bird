@@ -1,0 +1,17 @@
+{
+  "name": "guaniao:guardian/vanilla/fisher",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "guaniao:guardian/vanilla/fisher",
+        "processors": {
+          "processors": []
+        },
+        "projection": "rigid"
+      }
+    }
+  ]
+}

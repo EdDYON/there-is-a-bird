@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#guaniao:blueberry_forest_habitat",
+  "features": "guaniao:blueberry_forest",
+  "step": "vegetal_decoration"
+}

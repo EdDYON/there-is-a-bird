@@ -1,0 +1,17 @@
+{
+  "name": "guaniao:guardian/civilization/home_10",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "guaniao:guardian/civilization/home_10",
+        "processors": {
+          "processors": []
+        },
+        "projection": "rigid"
+      }
+    }
+  ]
+}

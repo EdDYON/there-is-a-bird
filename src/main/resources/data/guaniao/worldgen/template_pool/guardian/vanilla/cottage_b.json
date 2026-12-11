@@ -1,0 +1,17 @@
+{
+  "name": "guaniao:guardian/vanilla/cottage_b",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "guaniao:guardian/vanilla/cottage_b",
+        "processors": {
+          "processors": []
+        },
+        "projection": "rigid"
+      }
+    }
+  ]
+}

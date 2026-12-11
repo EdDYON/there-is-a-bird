@@ -1,0 +1,566 @@
+{
+  "model": "guaniao:geo/night_heron.geo.json",
+  "poses": [
+    {
+      "id": "standing",
+      "animation": "idle",
+      "time": 0.0,
+      "bones": {
+        "body": {
+          "rotation": [
+            -20.75,
+            0,
+            0
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "position": [
+            0,
+            -2.425,
+            3.725
+          ]
+        },
+        "tianxian_1": {
+          "rotation": [
+            -40,
+            0,
+            0
+          ]
+        },
+        "wing_fly_left": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "neck": {
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            0.5,
+            1
+          ]
+        },
+        "wing_fly_right": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "tianxian_2": {
+          "rotation": [
+            -45.23809,
+            -1.77007,
+            1.78151
+          ]
+        }
+      }
+    },
+    {
+      "id": "looking",
+      "animation": "idle_diff_1",
+      "time": 0.7,
+      "bones": {
+        "body": {
+          "rotation": [
+            -20.5483,
+            7.01591,
+            4.46457
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8.2636,
+            44.98434,
+            1.46086
+          ],
+          "position": [
+            -0.375,
+            2.505,
+            3.505
+          ]
+        },
+        "tianxian_1": {
+          "rotation": [
+            -40,
+            0,
+            0
+          ]
+        },
+        "neck": {
+          "rotation": [
+            -6.58001,
+            -1.33246,
+            6.87263
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "tianxian_2": {
+          "rotation": [
+            -45.24,
+            -1.77,
+            1.78
+          ]
+        },
+        "wing_fly_left": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "wing_fly_right": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stretching",
+      "animation": "idle_diff_3",
+      "time": 0.2,
+      "bones": {
+        "body": {
+          "rotation": [
+            -20.75,
+            0,
+            0
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "position": [
+            0,
+            2.88,
+            1.78
+          ]
+        },
+        "tianxian_1": {
+          "rotation": [
+            -40,
+            0,
+            0
+          ]
+        },
+        "neck": {
+          "rotation": [
+            -6.25,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1.1225,
+            1
+          ]
+        },
+        "tianxian_2": {
+          "rotation": [
+            -45.24,
+            -1.77,
+            1.78
+          ]
+        },
+        "wing_fly_left": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "wing_fly_right": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "preening",
+      "animation": "idle_diff_4",
+      "time": 0.2667,
+      "bones": {
+        "body": {
+          "rotation": [
+            -16.2347,
+            21.09914,
+            1.91329
+          ],
+          "position": [
+            1,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            -21.41938,
+            43.20717,
+            -35.76899
+          ],
+          "position": [
+            -2.75,
+            -2.095,
+            0.755
+          ]
+        },
+        "tianxian_1": {
+          "rotation": [
+            -17.5,
+            0,
+            0
+          ]
+        },
+        "neck": {
+          "rotation": [
+            40.5056,
+            -10.59366,
+            24.98043
+          ],
+          "scale": [
+            1,
+            0.8,
+            1
+          ]
+        },
+        "tianxian_2": {
+          "rotation": [
+            -14.49,
+            -1.77,
+            1.78
+          ]
+        },
+        "wing_fly_left": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "wing_fly_right": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "leg_left": {
+          "rotation": [
+            -113.45174,
+            26.78701,
+            15.95301
+          ],
+          "position": [
+            0.475,
+            0.7,
+            0.675
+          ],
+          "scale": [
+            1,
+            1.3,
+            1
+          ]
+        },
+        "lowerleg_right": {
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "foot_right": {
+          "rotation": [
+            45.75,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stepping",
+      "animation": "walk",
+      "time": 0.2333,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            -0.475,
+            0
+          ]
+        },
+        "body": {
+          "rotation": [
+            1.86,
+            0,
+            0
+          ],
+          "position": [
+            0,
+            0.125,
+            0.4
+          ]
+        },
+        "head": {
+          "rotation": [
+            0.575,
+            0,
+            0
+          ],
+          "position": [
+            0,
+            -3.25,
+            0.65
+          ]
+        },
+        "leg_right": {
+          "rotation": [
+            33.15,
+            3.85,
+            1.77
+          ]
+        },
+        "lowerleg_left": {
+          "rotation": [
+            6.47,
+            0,
+            0
+          ]
+        },
+        "leg_left": {
+          "rotation": [
+            -8.25,
+            -2.03,
+            -0.94
+          ]
+        },
+        "lowerleg_right": {
+          "rotation": [
+            -59.47,
+            0,
+            0
+          ]
+        },
+        "foot_left": {
+          "rotation": [
+            -35.5,
+            0,
+            0
+          ]
+        },
+        "foot_right": {
+          "rotation": [
+            90.5,
+            0,
+            0
+          ]
+        },
+        "wing_fly_left": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "wing_fly_right": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "neck": {
+          "rotation": [
+            25.25,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            0.4825,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "sleeping",
+      "animation": "sleep_loop",
+      "time": 0.0,
+      "bones": {
+        "root": {
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "head": {
+          "rotation": [
+            95.40905,
+            47.29031,
+            28.87404
+          ],
+          "position": [
+            -1.825,
+            -4.075,
+            2
+          ]
+        },
+        "neck": {
+          "rotation": [
+            -68.42936,
+            -28.44002,
+            14.62835
+          ],
+          "scale": [
+            1,
+            0.6,
+            1
+          ]
+        },
+        "tianxian_1": {
+          "rotation": [
+            -84.42956,
+            12.81021,
+            -12.82885
+          ]
+        },
+        "tianxian_2": {
+          "rotation": [
+            -86.40602,
+            -2.34181,
+            9.34843
+          ]
+        },
+        "body": {
+          "rotation": [
+            10,
+            0,
+            0
+          ],
+          "position": [
+            0,
+            -0.075,
+            0.875
+          ]
+        },
+        "wing_right": {
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "position": [
+            0,
+            0.08,
+            0
+          ]
+        },
+        "wing_left": {
+          "rotation": [
+            -5.60977,
+            -4.82517,
+            21.90288
+          ],
+          "position": [
+            0,
+            0.8,
+            0
+          ]
+        },
+        "wing_fly_left": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "wing_fly_right": {
+          "scale": [
+            0,
+            0,
+            0
+          ]
+        },
+        "foot_left": {
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        "foot_right": {
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ]
+        },
+        "eye_left": {
+          "scale": [
+            1,
+            0.3,
+            1
+          ]
+        },
+        "eye_right": {
+          "scale": [
+            1,
+            0.3,
+            1
+          ]
+        }
+      }
+    }
+  ]
+}

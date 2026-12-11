@@ -1,0 +1,17 @@
+{
+  "name": "guaniao:guardian/vanilla/farm_plot",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "guaniao:guardian/vanilla/farm_plot",
+        "processors": {
+          "processors": []
+        },
+        "projection": "rigid"
+      }
+    }
+  ]
+}

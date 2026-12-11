@@ -1,0 +1,15 @@
+{
+  "type": "guaniao:guardian_village",
+  "biomes": [
+    "guaniao:relic_feather_forest"
+  ],
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "full",
+      "spawns": []
+    }
+  },
+  "start_pool": "guaniao:guardian/vanilla/center",
+  "step": "surface_structures",
+  "terrain_adaptation": "none"
+}

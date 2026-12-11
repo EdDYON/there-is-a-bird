@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "guaniao:block/bird_sculpture"
+    },
+    "facing=east": {
+      "model": "guaniao:block/bird_sculpture"
+    },
+    "facing=south": {
+      "model": "guaniao:block/bird_sculpture"
+    },
+    "facing=west": {
+      "model": "guaniao:block/bird_sculpture"
+    }
+  }
+}

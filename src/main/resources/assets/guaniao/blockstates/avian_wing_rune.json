@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "guaniao:block/avian_wing_rune"
+    },
+    "lit=true": {
+      "model": "guaniao:block/avian_wing_rune_lit"
+    }
+  }
+}

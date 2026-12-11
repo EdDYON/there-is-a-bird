@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "stone=false,ancient=false": {
+      "model": "guaniao:block/bird_figurine_wood"
+    },
+    "stone=false,ancient=true": {
+      "model": "guaniao:block/bird_figurine_ancient"
+    },
+    "stone=true,ancient=false": {
+      "model": "guaniao:block/bird_figurine_stone"
+    },
+    "stone=true,ancient=true": {
+      "model": "guaniao:block/bird_figurine_ancient"
+    }
+  }
+}

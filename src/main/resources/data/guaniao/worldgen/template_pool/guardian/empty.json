@@ -1,0 +1,5 @@
+{
+  "name": "guaniao:guardian/empty",
+  "fallback": "minecraft:empty",
+  "elements": []
+}

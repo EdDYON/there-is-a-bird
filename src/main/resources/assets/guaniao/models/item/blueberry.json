@@ -1,0 +1,15 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "guaniao:item/blueberry_flesh"
+  },
+  "base": {
+    "parent": "guaniao:item/blueberry_hand"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "guaniao:item/blueberry_icon"
+    }
+  }
+}

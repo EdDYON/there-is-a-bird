@@ -1,0 +1,11 @@
+{
+  "structures": [
+    {
+      "structure": "guaniao:avian_village",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "guaniao:basin_village"
+  }
+}

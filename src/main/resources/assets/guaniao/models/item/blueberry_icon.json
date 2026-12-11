@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "guaniao:item/blueberry",
+    "particle": "guaniao:item/blueberry_flesh"
+  }
+}

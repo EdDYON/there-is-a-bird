@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:block/block",
+  "loader": "forge:obj",
+  "model": "guaniao:models/block/blueberry_bush_stage2.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "0": "guaniao:block/blueberry_bush",
+    "particle": "minecraft:block/oak_leaves"
+  }
+}

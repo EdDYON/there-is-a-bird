@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "guaniao:avian_gateway",
+      "weight": 3
+    },
+    {
+      "structure": "guaniao:avian_dwelling",
+      "weight": 2
+    },
+    {
+      "structure": "guaniao:avian_sanctuary",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 26,
+    "separation": 11,
+    "salt": 68411237
+  }
+}

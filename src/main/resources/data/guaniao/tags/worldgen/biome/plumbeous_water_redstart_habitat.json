@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:river",
+    "minecraft:windswept_hills",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:windswept_forest",
+    "minecraft:meadow",
+    "guaniao:relic_feather_forest"
+  ]
+}

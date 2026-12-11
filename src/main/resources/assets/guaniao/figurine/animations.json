@@ -1,0 +1,1006 @@
+{
+  "night_heron": {
+    "source": "night_heron",
+    "idle": "idle",
+    "clips": [
+      {
+        "id": "idle",
+        "ticks": 32
+      },
+      {
+        "id": "idle_diff_1",
+        "ticks": 32
+      },
+      {
+        "id": "idle_diff_2",
+        "ticks": 34
+      },
+      {
+        "id": "idle_diff_3",
+        "ticks": 44
+      },
+      {
+        "id": "idle_diff_4",
+        "ticks": 31
+      },
+      {
+        "id": "idle_diff_5",
+        "ticks": 30
+      },
+      {
+        "id": "eat",
+        "ticks": 30
+      },
+      {
+        "id": "walk",
+        "ticks": 19
+      },
+      {
+        "id": "run",
+        "ticks": 8
+      },
+      {
+        "id": "fly_loop",
+        "ticks": 20
+      },
+      {
+        "id": "fly_flapping_wing",
+        "ticks": 12
+      },
+      {
+        "id": "fly_flapping_wing_loop",
+        "ticks": 12
+      },
+      {
+        "id": "sleep",
+        "ticks": 15
+      },
+      {
+        "id": "sleep_loop",
+        "ticks": 20
+      },
+      {
+        "id": "offer_fish",
+        "ticks": 25
+      }
+    ]
+  },
+  "sparrow": {
+    "source": "sparrow",
+    "idle": "animation.idle",
+    "clips": [
+      {
+        "id": "animation.idle",
+        "ticks": 40
+      },
+      {
+        "id": "animation.idle_diff_1",
+        "ticks": 40
+      },
+      {
+        "id": "animation.idle_diff_2",
+        "ticks": 80
+      },
+      {
+        "id": "animation.idle_diff_3",
+        "ticks": 70
+      },
+      {
+        "id": "animation.walk",
+        "ticks": 10
+      },
+      {
+        "id": "animation.fly",
+        "ticks": 40
+      }
+    ]
+  },
+  "long_tailed_tit": {
+    "source": "long_tailed_tit",
+    "idle": "idle",
+    "clips": [
+      {
+        "id": "idle",
+        "ticks": 40
+      },
+      {
+        "id": "idle_diff_1",
+        "ticks": 28
+      },
+      {
+        "id": "idle_diff_2",
+        "ticks": 42
+      },
+      {
+        "id": "idle_diff_3",
+        "ticks": 28
+      },
+      {
+        "id": "eat",
+        "ticks": 47
+      },
+      {
+        "id": "walk",
+        "ticks": 4
+      },
+      {
+        "id": "fly_loop",
+        "ticks": 6
+      }
+    ]
+  },
+  "cockatiel": {
+    "source": "cockatiel",
+    "idle": "animation.idle",
+    "clips": [
+      {
+        "id": "animation.idle",
+        "ticks": 160
+      },
+      {
+        "id": "animation.walk",
+        "ticks": 10
+      },
+      {
+        "id": "animation.idle_diff_1",
+        "ticks": 165
+      },
+      {
+        "id": "animation.idle_diff_2",
+        "ticks": 60
+      },
+      {
+        "id": "animation.idle_diff_3",
+        "ticks": 160
+      },
+      {
+        "id": "animation.fly",
+        "ticks": 40
+      },
+      {
+        "id": "animation.sleep",
+        "ticks": 40
+      },
+      {
+        "id": "animation.sleep_loop",
+        "ticks": 40
+      },
+      {
+        "id": "animation.eat",
+        "ticks": 80
+      }
+    ]
+  },
+  "macaw": {
+    "source": "macaw",
+    "idle": "idle",
+    "clips": [
+      {
+        "id": "idle",
+        "ticks": 19
+      },
+      {
+        "id": "idle_diff_1",
+        "ticks": 24
+      },
+      {
+        "id": "idle_diff_2",
+        "ticks": 28
+      },
+      {
+        "id": "idle_diff_3",
+        "ticks": 60
+      },
+      {
+        "id": "idle_diff_4",
+        "ticks": 16
+      },
+      {
+        "id": "walk",
+        "ticks": 12
+      },
+      {
+        "id": "fly_flapping_wing_loop",
+        "ticks": 6
+      },
+      {
+        "id": "eat",
+        "ticks": 28
+      },
+      {
+        "id": "sleep",
+        "ticks": 121
+      },
+      {
+        "id": "sleep_loop",
+        "ticks": 40
+      }
+    ]
+  },
+  "budgerigar": {
+    "source": "budgerigar",
+    "idle": "idle",
+    "clips": [
+      {
+        "id": "idle",
+        "ticks": 16
+      },
+      {
+        "id": "idle_diff_1",
+        "ticks": 24
+      },
+      {
+        "id": "idle_diff_2",
+        "ticks": 29
+      },
+      {
+        "id": "idle_diff_3",
+        "ticks": 60
+      },
+      {
+        "id": "eat",
+        "ticks": 28
+      },
+      {
+        "id": "sleep",
+        "ticks": 121
+      },
+      {
+        "id": "sleep_loop",
+        "ticks": 40
+      },
+      {
+        "id": "walk",
+        "ticks": 8
+      },
+      {
+        "id": "fly_flapping_wing_loop",
+        "ticks": 6
+      }
+    ]
+  },
+  "spotted_dove": {
+    "source": "spotted_dove",
+    "idle": "idle",
+    "clips": [
+      {
+        "id": "idle",
+        "ticks": 27
+      },
+      {
+        "id": "idle_diff_1",
+        "ticks": 24
+      },
+      {
+        "id": "idle_diff_2",
+        "ticks": 32
+      },
+      {
+        "id": "idle_diff_3",
+        "ticks": 28
+      },
+      {
+        "id": "walk",
+        "ticks": 10
+      },
+      {
+        "id": "fly_loop",
+        "ticks": 20
+      },
+      {
+        "id": "fly_flapping_wing",
+        "ticks": 12
+      },
+      {
+        "id": "fly_flapping_wing_loop",
+        "ticks": 6
+      },
+      {
+        "id": "idle_diff_4",
+        "ticks": 40
+      },
+      {
+        "id": "idle_diff_5",
+        "ticks": 40
+      },
+      {
+        "id": "idle_diff_6",
+        "ticks": 30
+      },
+      {
+        "id": "courtship_walk",
+        "ticks": 10
+      },
+      {
+        "id": "courtship_stand",
+        "ticks": 20
+      },
+      {
+        "id": "courtship_step_in",
+        "ticks": 3
+      }
+    ]
+  },
+  "pigeon": {
+    "source": "columbid",
+    "idle": "idle",
+    "clips": [
+      {
+        "id": "idle",
+        "ticks": 27
+      },
+      {
+        "id": "idle_diff_1",
+        "ticks": 24
+      },
+      {
+        "id": "idle_diff_2",
+        "ticks": 32
+      },
+      {
+        "id": "idle_diff_3",
+        "ticks": 28
+      },
+      {
+        "id": "walk",
+        "ticks": 10
+      },
+      {
+        "id": "fly_loop",
+        "ticks": 20
+      },
+      {
+        "id": "fly_flapping_wing",
+        "ticks": 12
+      },
+      {
+        "id": "fly_flapping_wing_loop",
+        "ticks": 6
+      },
+      {
+        "id": "idle_diff_4",
+        "ticks": 40
+      }
+    ]
+  },
+  "crow": {
+    "source": "crow",
+    "idle": "animation.idle",
+    "clips": [
+      {
+        "id": "animation.idle",
+        "ticks": 80
+      },
+      {
+        "id": "animation.walk",
+        "ticks": 40
+      },
+      {
+        "id": "animation.fly",
+        "ticks": 40
+      },
+      {
+        "id": "animation.fly_loop",
+        "ticks": 20
+      },
+      {
+        "id": "animation.idle_diff_1",
+        "ticks": 50
+      },
+      {
+        "id": "animation.idle_diff_2",
+        "ticks": 145
+      },
+      {
+        "id": "animation.eat",
+        "ticks": 80
+      },
+      {
+        "id": "animation.sleep",
+        "ticks": 40
+      },
+      {
+        "id": "animation.sleep2",
+        "ticks": 40
+      }
+    ]
+  },
+  "seagull": {
+    "source": "seagull",
+    "idle": "idle",
+    "clips": [
+      {
+        "id": "idle",
+        "ticks": 32
+      },
+      {
+        "id": "walk",
+        "ticks": 19
+      },
+      {
+        "id": "fly_loop",
+        "ticks": 20
+      },
+      {
+        "id": "fly_flapping_wing",
+        "ticks": 12
+      },
+      {
+        "id": "fly_flapping_wing_loop",
+        "ticks": 12
+      },
+      {
+        "id": "idle_diff_1",
+        "ticks": 24
+      },
+      {
+        "id": "idle_diff_2",
+        "ticks": 30
+      },
+      {
+        "id": "idle_diff_3",
+        "ticks": 28
+      },
+      {
+        "id": "idle_diff_4",
+        "ticks": 30
+      },
+      {
+        "id": "eat",
+        "ticks": 32
+      },
+      {
+        "id": "sleep",
+        "ticks": 15
+      },
+      {
+        "id": "sleep_loop",
+        "ticks": 40
+      }
+    ]
+  },
+  "kiwi": {
+    "source": "kiwi",
+    "idle": "animation.idle",
+    "clips": [
+      {
+        "id": "animation.idle",
+        "ticks": 40
+      },
+      {
+        "id": "animation.walk",
+        "ticks": 10
+      },
+      {
+        "id": "animation.idle_diff_1",
+        "ticks": 45
+      },
+      {
+        "id": "animation.idle_diff_2",
+        "ticks": 60
+      },
+      {
+        "id": "animation.sleep",
+        "ticks": 10
+      },
+      {
+        "id": "animation.sleep_loop",
+        "ticks": 40
+      }
+    ]
+  },
+  "myna": {
+    "source": "myna",
+    "idle": "animation.idle",
+    "clips": [
+      {
+        "id": "animation.idle",
+        "ticks": 80
+      },
+      {
+        "id": "animation.walk",
+        "ticks": 27
+      },
+      {
+        "id": "animation.fly",
+        "ticks": 40
+      },
+      {
+        "id": "animation.idle_diff_1",
+        "ticks": 60
+      },
+      {
+        "id": "animation.idle_diff_2",
+        "ticks": 55
+      },
+      {
+        "id": "animation.sleep",
+        "ticks": 15
+      },
+      {
+        "id": "animation.sleep_loop",
+        "ticks": 40
+      }
+    ]
+  },
+  "cassowary": {
+    "source": "cassowary",
+    "idle": "idle",
+    "clips": [
+      {
+        "id": "idle",
+        "ticks": 80
+      },
+      {
+        "id": "idle_looking",
+        "ticks": 350
+      },
+      {
+        "id": "idle_alerting",
+        "ticks": 220
+      },
+      {
+        "id": "running",
+        "ticks": 24
+      },
+      {
+        "id": "trotting",
+        "ticks": 19
+      },
+      {
+        "id": "sprinting",
+        "ticks": 14
+      },
+      {
+        "id": "warning",
+        "ticks": 57
+      },
+      {
+        "id": "hurt",
+        "ticks": 19
+      },
+      {
+        "id": "swoop",
+        "ticks": 28
+      },
+      {
+        "id": "peck",
+        "ticks": 25
+      },
+      {
+        "id": "sawllow",
+        "ticks": 75
+      },
+      {
+        "id": "sleeping_ready",
+        "ticks": 29
+      },
+      {
+        "id": "sleeping_idle",
+        "ticks": 80
+      },
+      {
+        "id": "sleeping_finish",
+        "ticks": 32
+      },
+      {
+        "id": "rest_ready",
+        "ticks": 34
+      },
+      {
+        "id": "rest_idle",
+        "ticks": 80
+      },
+      {
+        "id": "rest_finish",
+        "ticks": 27
+      }
+    ]
+  },
+  "kestrel": {
+    "source": "kestrel",
+    "idle": "idle",
+    "clips": [
+      {
+        "id": "idle",
+        "ticks": 16
+      },
+      {
+        "id": "idle_diff_1",
+        "ticks": 24
+      },
+      {
+        "id": "idle_diff_2",
+        "ticks": 28
+      },
+      {
+        "id": "idle_diff_3",
+        "ticks": 52
+      },
+      {
+        "id": "walk",
+        "ticks": 8
+      },
+      {
+        "id": "sleep",
+        "ticks": 14
+      },
+      {
+        "id": "sleep_loop",
+        "ticks": 40
+      },
+      {
+        "id": "fly_loop",
+        "ticks": 20
+      },
+      {
+        "id": "fly_flapping_wing",
+        "ticks": 12
+      },
+      {
+        "id": "fly_flapping_wing_loop",
+        "ticks": 6
+      }
+    ]
+  },
+  "woodcock": {
+    "source": "woodcock",
+    "idle": "animation.idle",
+    "clips": [
+      {
+        "id": "animation.idle",
+        "ticks": 100
+      },
+      {
+        "id": "animation.walk",
+        "ticks": 10
+      },
+      {
+        "id": "animation.walk1",
+        "ticks": 5
+      },
+      {
+        "id": "animation.walk1_idle",
+        "ticks": 10
+      },
+      {
+        "id": "animation.walk2",
+        "ticks": 5
+      },
+      {
+        "id": "animation.walk2_idle",
+        "ticks": 10
+      },
+      {
+        "id": "animation.eat",
+        "ticks": 90
+      },
+      {
+        "id": "animation.idle_diff_1",
+        "ticks": 70
+      },
+      {
+        "id": "animation.idle_diff_2",
+        "ticks": 100
+      },
+      {
+        "id": "animation.fly",
+        "ticks": 20
+      },
+      {
+        "id": "animation.sleep",
+        "ticks": 15
+      },
+      {
+        "id": "animation.sleep_loop",
+        "ticks": 40
+      }
+    ]
+  },
+  "umbrella_cockatoo": {
+    "source": "umbrella_cockatoo",
+    "idle": "animation.idle",
+    "clips": [
+      {
+        "id": "animation.emotion1",
+        "ticks": 10
+      },
+      {
+        "id": "animation.emotion1_loop",
+        "ticks": 40
+      },
+      {
+        "id": "animation.emotion2",
+        "ticks": 10
+      },
+      {
+        "id": "animation.emotion2_loop",
+        "ticks": 40
+      },
+      {
+        "id": "animation.idle",
+        "ticks": 80
+      },
+      {
+        "id": "animation.walk",
+        "ticks": 20
+      },
+      {
+        "id": "animation.idle_diff_1",
+        "ticks": 40
+      },
+      {
+        "id": "animation.idle_diff_2",
+        "ticks": 40
+      },
+      {
+        "id": "animation.fly",
+        "ticks": 40
+      },
+      {
+        "id": "animation.eat",
+        "ticks": 115
+      },
+      {
+        "id": "animation.sleep",
+        "ticks": 15
+      },
+      {
+        "id": "animation.sleep_loop",
+        "ticks": 40
+      },
+      {
+        "id": "animation.special_call",
+        "ticks": 12
+      },
+      {
+        "id": "animation.special_call_flying",
+        "ticks": 12
+      }
+    ]
+  },
+  "hummingbird": {
+    "source": "hummingbird_runtime",
+    "idle": "animation.idle",
+    "clips": [
+      {
+        "id": "animation.idle",
+        "ticks": 70
+      },
+      {
+        "id": "animation.fly",
+        "ticks": 40
+      },
+      {
+        "id": "animation.fly_idle",
+        "ticks": 70
+      },
+      {
+        "id": "animation.idle_diff_1",
+        "ticks": 80
+      },
+      {
+        "id": "animation.idle_diff_2",
+        "ticks": 80
+      },
+      {
+        "id": "animation.sleep",
+        "ticks": 40
+      }
+    ]
+  },
+  "cockatoo": {
+    "source": "cockatoo",
+    "idle": "animation.idle",
+    "clips": [
+      {
+        "id": "animation.idle",
+        "ticks": 80
+      },
+      {
+        "id": "animation.walk",
+        "ticks": 20
+      },
+      {
+        "id": "animation.idle_diff_1",
+        "ticks": 40
+      },
+      {
+        "id": "animation.idle_diff_2",
+        "ticks": 40
+      },
+      {
+        "id": "animation.fly",
+        "ticks": 40
+      },
+      {
+        "id": "animation.eat",
+        "ticks": 115
+      },
+      {
+        "id": "animation.sleep",
+        "ticks": 15
+      },
+      {
+        "id": "animation.sleep_loop",
+        "ticks": 40
+      }
+    ]
+  },
+  "kingfisher": {
+    "source": "kingfisher",
+    "idle": "animation.idle",
+    "clips": [
+      {
+        "id": "animation.idle",
+        "ticks": 70
+      },
+      {
+        "id": "animation.fight_idle",
+        "ticks": 70
+      },
+      {
+        "id": "animation.sleep",
+        "ticks": 40
+      },
+      {
+        "id": "animation.fly",
+        "ticks": 10
+      },
+      {
+        "id": "animation.swoop",
+        "ticks": 10
+      },
+      {
+        "id": "animation.fly_idle",
+        "ticks": 70
+      },
+      {
+        "id": "animation.idle_diff_1",
+        "ticks": 80
+      },
+      {
+        "id": "animation.idle_diff_2",
+        "ticks": 25
+      },
+      {
+        "id": "animation.idle_diff_3",
+        "ticks": 20
+      }
+    ]
+  },
+  "ostrich": {
+    "source": "ostrich",
+    "idle": "animation.idle",
+    "clips": [
+      {
+        "id": "animation.idle",
+        "ticks": 80
+      },
+      {
+        "id": "animation.walk",
+        "ticks": 40
+      },
+      {
+        "id": "animation.run",
+        "ticks": 10
+      },
+      {
+        "id": "animation.idle_diff_1",
+        "ticks": 30
+      },
+      {
+        "id": "animation.idle_diff_2",
+        "ticks": 80
+      },
+      {
+        "id": "animation.sit",
+        "ticks": 20
+      },
+      {
+        "id": "animation.sit_loop",
+        "ticks": 80
+      },
+      {
+        "id": "animation.sleep",
+        "ticks": 60
+      },
+      {
+        "id": "animation.sleep_loop",
+        "ticks": 40
+      },
+      {
+        "id": "animation.wake_sit",
+        "ticks": 20
+      },
+      {
+        "id": "animation.wake_sleep",
+        "ticks": 32
+      },
+      {
+        "id": "animation.wake_sit_fast",
+        "ticks": 8
+      },
+      {
+        "id": "animation.wake_sleep_fast",
+        "ticks": 10
+      }
+    ]
+  },
+  "java_sparrow": {
+    "source": "java_sparrow",
+    "idle": "animation.idle",
+    "clips": [
+      {
+        "id": "animation.idle",
+        "ticks": 80
+      },
+      {
+        "id": "animation.idle_diff_1",
+        "ticks": 40
+      },
+      {
+        "id": "animation.idle_diff_2",
+        "ticks": 40
+      },
+      {
+        "id": "animation.walk",
+        "ticks": 10
+      },
+      {
+        "id": "animation.fly",
+        "ticks": 40
+      },
+      {
+        "id": "animation.eat",
+        "ticks": 80
+      },
+      {
+        "id": "animation.sleep",
+        "ticks": 15
+      },
+      {
+        "id": "animation.sleep_loop",
+        "ticks": 40
+      }
+    ]
+  },
+  "plumbeous_water_redstart": {
+    "source": "plumbeous_water_redstart",
+    "idle": "animation.idle",
+    "clips": [
+      {
+        "id": "animation.idle",
+        "ticks": 80
+      },
+      {
+        "id": "animation.idle_diff_1",
+        "ticks": 54
+      },
+      {
+        "id": "animation.idle_diff_2",
+        "ticks": 30
+      },
+      {
+        "id": "animation.walk",
+        "ticks": 10
+      },
+      {
+        "id": "animation.fly",
+        "ticks": 720
+      },
+      {
+        "id": "animation.eat",
+        "ticks": 80
+      },
+      {
+        "id": "animation.sleep",
+        "ticks": 15
+      },
+      {
+        "id": "animation.sleep_loop",
+        "ticks": 80
+      }
+    ]
+  }
+}

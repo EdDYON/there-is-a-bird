@@ -1,0 +1,42 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "EdDYON.guaniao.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "guaniao.refmap.json",
+  "mixins": [
+    "BirdRaycastMixin",
+    "BirdFigurinePickMixin",
+    "BlockStateBaseMixin",
+    "PressurePlateBlockMixin",
+    "ServerEntityTrackingMixin",
+    "VillagerTradePriceMixin",
+    "GuardianResidentScheduleMixin",
+    "GuardianBirdHeadPerchMixin",
+    "GuardianSocialAiMixin",
+    "AvianGeodeBurialMixin",
+    "WeightedPressurePlateBlockMixin",
+    "AvianForestClimateMixin",
+    "AvianForestBiomeSourceMixin",
+    "AvianBasinRandomStateAccess",
+    "AvianBasinGeneratorMixin",
+    "AvianBasinAquiferMixin",
+    "AvianSculptureCollisionMixin",
+    "AvianPathNavigationRegionAccess",
+    "AvianSculpturePathMixin",
+    "AvianVillageStateMixin"
+  ],
+  "client": [
+    "client.BirdFigurineUseItemMixin",
+    "client.BirdNoteBookMixin",
+    "client.ModDescriptionMixin",
+    "client.PrankFoodNameMixin",
+    "client.AvianBasinSkyMixin",
+    "client.AvianCanopyLightMixin",
+    "client.GuardianSocialVillagerMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
